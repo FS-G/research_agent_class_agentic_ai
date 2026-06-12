@@ -1,0 +1,16 @@
+month,ghi_kwh_per_m2_per_day,peak_sun_hours,notes
+January,4.8,4.8,clear winter skies
+February,5.5,5.5,rising irradiance
+March,6.3,6.3,high
+April,6.8,6.8,high pre-monsoon
+May,7.0,7.0,annual peak
+June,6.4,6.4,onset of humidity/haze
+July,5.6,5.6,monsoon cloud cover
+August,5.4,5.4,monsoon cloud cover
+September,5.9,5.9,recovering
+October,6.0,6.0,clear
+November,5.2,5.2,declining
+December,4.6,4.6,annual low
+annual_average,5.8,5.8,Karachi coastal climate
+specific_yield_kwh_per_kwp_year,1600,,typical Karachi PV specific yield (1550-1700)
+performance_ratio,0.78,,typical for rooftop industrial PV
